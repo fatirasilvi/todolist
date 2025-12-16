@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1068829717820",
+    "project_id": "cobafirebase-ppb12",
+    "storage_bucket": "cobafirebase-ppb12.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1068829717820:android:487437d3b5e29fc5c01a39",
+        "android_client_info": {
+          "package_name": "com.example.todolist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAPeIYTO-JX4VSkjVF-KWc5fcN_efyrt4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
